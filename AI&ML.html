@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>KL LMS | AI & Machine Learning</title>
+  <link rel="stylesheet" href="dashboard.css">
+  <style>
+    .section-title { margin-top: 25px; font-size: 26px; color: #8B0000; }
+    .info-card {
+      width: 100%; background: #fff; padding: 25px;
+      border-radius: 18px; border-left: 6px solid #8B0000;
+      box-shadow: 0 4px 18px rgba(0,0,0,0.1); margin-bottom: 20px;
+    }
+    .assignment-card {
+      background: #fff; padding: 25px; border-radius: 18px;
+      border-left: 6px solid #8B0000; box-shadow: 0 4px 18px rgba(0,0,0,0.1);
+      cursor: pointer; margin-bottom: 18px;
+    }
+    .assignment-card h3 { margin: 0; }
+    .assignment-card p { margin: 5px 0; color: #555; }
+    ul { margin-left: 20px; }
+  </style>
+</head>
+<body>
+
+<div class="sidebar">
+  <div>
+    <h2>KL LMS</h2>
+    <ul>
+      <li><a href="dashboard.html">Dashboard</a></li>
+      <li class="active"><a href="courses.html">Courses</a></li>
+      <li><a href="Assignments.html">Assignments</a></li>
+      <li><a href="Grades.html">Grades</a></li>
+      <li><a href="Announcements.html">Announcements</a></li>
+    </ul>
+  </div>
+  <ul>
+    <li><a href="index.html">Logout</a></li>
+  </ul>
+</div>
+
+<div class="main-content">
+  <div class="topbar">
+    <input type="text" placeholder="Search in course..." />
+    <div class="profile">
+      <span>Hello, Charan</span>
+      <img src="https://i.pravatar.cc/100?img=12">
+    </div>
+  </div>
+
+  <div class="dashboard">
+    <h1>AI & Machine Learning</h1>
+    <p>Course Overview & Learning Material</p>
+
+    <h2 class="section-title">Course Overview</h2>
+    <div class="info-card">
+      <p>
+        This course introduces Artificial Intelligence and Machine Learning
+        concepts, covering data preprocessing, supervised learning,
+        and real-world ML applications.
+      </p>
+    </div>
+
+    <h2 class="section-title">Topics Covered</h2>
+    <div class="info-card">
+      <ul>
+        <li>Introduction to AI & ML</li>
+        <li>Python for ML</li>
+        <li>NumPy & Pandas</li>
+        <li>Linear & Logistic Regression</li>
+        <li>Classification Algorithms</li>
+        <li>Model Evaluation</li>
+        <li>Mini ML Projects</li>
+      </ul>
+    </div>
+
+    <h2 class="section-title">Assignments</h2>
+
+    <div class="assignment-card">
+      <h3>Assignment 1: NumPy & Pandas Exercise</h3>
+      <p>Deadline: Feb 26, 2025</p>
+      <p>Status: Pending</p>
+    </div>
+
+    <div class="assignment-card">
+      <h3>Assignment 2: Linear Regression Project</h3>
+      <p>Deadline: Mar 4, 2025</p>
+      <p>Status: Pending</p>
+    </div>
+
+    <div class="assignment-card">
+      <h3>Assignment 3: ML Model Evaluation</h3>
+      <p>Deadline: Mar 12, 2025</p>
+      <p>Status: Pending</p>
+    </div>
+
+    <h2 class="section-title">Exams</h2>
+    <div class="info-card">
+      <ul>
+        <li>Midterm Exam — March 18, 2025</li>
+        <li>Project Demo — April 22, 2025</li>
+        <li>Final Exam — April 30, 2025</li>
+      </ul>
+    </div>
+
+  </div>
+</div>
+
+</body>
+</html>

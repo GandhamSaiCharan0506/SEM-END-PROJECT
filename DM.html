@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KL LMS | Discrete Mathematics</title>
+    <link rel="stylesheet" href="dashboard.css">
+    <style>
+        .section-title { margin-top: 25px; font-size: 26px; color: #8B0000; }
+        .info-card, .assignment-card {
+            background: #fff; padding: 25px; border-radius: 18px;
+            border-left: 6px solid #8B0000; box-shadow: 0 4px 18px rgba(0,0,0,0.1);
+            margin-bottom: 20px;
+        }
+        .assignment-card { cursor: pointer; }
+        ul { margin-left: 20px; }
+    </style>
+</head>
+
+<body>
+
+    <div class="sidebar">
+        <div>
+            <h2>KL LMS</h2>
+            <ul>
+                <li><a href="dashboard.html">Dashboard</a></li>
+                <li class="active"><a href="courses.html">Courses</a></li>
+                <li><a href="Assignments.html">Assignments</a></li>
+                <li><a href="Grades.html">Grades</a></li>
+                <li><a href="Announcements.html">Announcements</a></li>
+            </ul>
+        </div>
+        <ul><li><a href="index.html">Logout</a></li></ul>
+    </div>
+
+    <div class="main-content">
+
+        <div class="topbar">
+            <input type="text" placeholder="Search in course..." />
+            <div class="profile">
+                <span>Hello, Charan</span>
+                <img src="https://i.pravatar.cc/100?img=41" alt="Profile">
+            </div>
+        </div>
+
+        <div class="dashboard">
+            <h1>Discrete Mathematics</h1>
+            <p>Course Overview & Learning Material</p>
+
+            <h2 class="section-title">Course Overview</h2>
+            <div class="info-card">
+                <h3>About the Course</h3>
+                <p>
+                    Discrete Mathematics is the foundation of computer science. This course covers logic,
+                    sets, relations, combinatorics, graphs, and proofs essential for algorithms and CS theory.
+                </p>
+            </div>
+
+            <h2 class="section-title">Topics Covered</h2>
+            <div class="info-card">
+                <h3>Module Breakdown</h3>
+                <ul>
+                    <li>Propositional & Predicate Logic</li>
+                    <li>Set Theory & Relations</li>
+                    <li>Functions & Counting Principles</li>
+                    <li>Permutations & Combinations</li>
+                    <li>Graph Theory & Trees</li>
+                    <li>Recurrence Relations</li>
+                    <li>Mathematical Proof Techniques</li>
+                </ul>
+            </div>
+
+            <h2 class="section-title">Assignments</h2>
+
+            <div class="assignment-card" onclick="alert('Opening Assignment 1...')">
+                <h3>Assignment 1: Logic Expressions & Truth Tables</h3>
+                <p>Deadline: Feb 13, 2025</p>
+                <p>Status: Pending</p>
+            </div>
+
+            <div class="assignment-card" onclick="alert('Opening Assignment 2...')">
+                <h3>Assignment 2: Combinatorics Worksheet</h3>
+                <p>Deadline: Feb 23, 2025</p>
+                <p>Status: Not Submitted</p>
+            </div>
+
+            <div class="assignment-card" onclick="alert('Opening Assignment 3...')">
+                <h3>Assignment 3: Graph Theory Problem Set</h3>
+                <p>Deadline: Mar 2, 2025</p>
+                <p>Status: Pending</p>
+            </div>
+
+            <h2 class="section-title">Exams</h2>
+            <div class="info-card">
+                <h3>Assessment Details</h3>
+                <ul>
+                    <li>Midterm Exam — March 16, 2025</li>
+                    <li>Quiz Series — April 5, 2025</li>
+                    <li>Final Written Exam — April 27, 2025</li>
+                </ul>
+            </div>
+
+        </div>
+    </div>
+
+</body>
+</html>

@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KL LMS | Java Programming</title>
+    <link rel="stylesheet" href="dashboard.css">
+    <style>
+        .section-title { margin-top: 25px; font-size: 26px; color: #8B0000; }
+        .info-card, .assignment-card {
+            background: #fff; padding: 25px; border-radius: 18px;
+            border-left: 6px solid #8B0000; box-shadow: 0 4px 18px rgba(0,0,0,0.1);
+            margin-bottom: 20px;
+        }
+        .assignment-card { cursor: pointer; }
+        ul { margin-left: 20px; }
+    </style>
+</head>
+
+<body>
+
+    <div class="sidebar">
+        <div>
+            <h2>KL LMS</h2>
+            <ul>
+                <li><a href="dashboard.html">Dashboard</a></li>
+                <li class="active"><a href="courses.html">Courses</a></li>
+                <li><a href="Assignments.html">Assignments</a></li>
+                <li><a href="Grades.html">Grades</a></li>
+                <li><a href="Announcements.html">Announcements</a></li>
+            </ul>
+        </div>
+        <ul><li><a href="index.html">Logout</a></li></ul>
+    </div>
+
+    <div class="main-content">
+
+        <div class="topbar">
+            <input type="text" placeholder="Search in course..." />
+            <div class="profile">
+                <span>Hello, Charan</span>
+                <img src="https://i.pravatar.cc/100?img=20" alt="Profile">
+            </div>
+        </div>
+
+        <div class="dashboard">
+            <h1>Java Programming</h1>
+            <p>Course Overview & Learning Material</p>
+
+            <h2 class="section-title">Course Overview</h2>
+            <div class="info-card">
+                <h3>About the Course</h3>
+                <p>
+                    This course teaches object-oriented programming using Java. Students will learn class
+                    design, inheritance, interfaces, exception handling, collections, and build real applications.
+                </p>
+            </div>
+
+            <h2 class="section-title">Topics Covered</h2>
+            <div class="info-card">
+                <h3>Module Breakdown</h3>
+                <ul>
+                    <li>Java Basics & Syntax</li>
+                    <li>Classes & Objects</li>
+                    <li>Inheritance & Polymorphism</li>
+                    <li>Abstract Classes & Interfaces</li>
+                    <li>Exception Handling</li>
+                    <li>Java Collections Framework</li>
+                    <li>File Handling & Mini Projects</li>
+                </ul>
+            </div>
+
+            <h2 class="section-title">Assignments</h2>
+            <div class="assignment-card" onclick="alert('Opening Assignment 1...')">
+                <h3>Assignment 1: OOP Concepts Program</h3>
+                <p>Deadline: Feb 11, 2025</p>
+                <p>Status: Pending</p>
+            </div>
+
+            <div class="assignment-card" onclick="alert('Opening Assignment 2...')">
+                <h3>Assignment 2: Banking System using OOP</h3>
+                <p>Deadline: Feb 21, 2025</p>
+                <p>Status: Not Submitted</p>
+            </div>
+
+            <div class="assignment-card" onclick="alert('Opening Assignment 3...')">
+                <h3>Assignment 3: Collections Framework Project</h3>
+                <p>Deadline: Feb 27, 2025</p>
+                <p>Status: Pending</p>
+            </div>
+
+            <h2 class="section-title">Exams</h2>
+            <div class="info-card">
+                <h3>Assessment Details</h3>
+                <ul>
+                    <li>Midterm Exam — March 10, 2025</li>
+                    <li>Java Lab Final — April 15, 2025</li>
+                    <li>Final Written Exam — April 29, 2025</li>
+                </ul>
+            </div>
+
+        </div>
+    </div>
+
+</body>
+</html>

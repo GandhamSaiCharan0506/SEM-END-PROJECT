@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>KL LMS | Data Structures</title>
+  <link rel="stylesheet" href="dashboard.css">
+  <style>
+    .section-title { margin-top: 25px; font-size: 26px; color: #8B0000; }
+    .info-card {
+      width: 100%; background: #fff; padding: 25px;
+      border-radius: 18px; border-left: 6px solid #8B0000;
+      box-shadow: 0 4px 18px rgba(0,0,0,0.1); margin-bottom: 20px;
+    }
+    .info-card h3 { margin-bottom: 10px; font-size: 22px; }
+    .info-card p, .info-card li { color: #555; font-size: 15px; }
+    ul { margin-left: 20px; }
+    .assignment-card {
+      background: #fff; padding: 25px; border-radius: 18px;
+      border-left: 6px solid #8B0000; box-shadow: 0 4px 18px rgba(0,0,0,0.1);
+      cursor: pointer; margin-bottom: 18px;
+    }
+    .assignment-card h3 { margin: 0; font-size: 20px; }
+    .assignment-card p { margin: 5px 0; color: #555; }
+  </style>
+</head>
+<body>
+
+<div class="sidebar">
+  <div>
+    <h2>KL LMS</h2>
+    <ul>
+      <li><a href="dashboard.html">Dashboard</a></li>
+      <li class="active"><a href="courses.html">Courses</a></li>
+      <li><a href="Assignments.html">Assignments</a></li>
+      <li><a href="Grades.html">Grades</a></li>
+      <li><a href="Announcements.html">Announcements</a></li>
+    </ul>
+  </div>
+  <ul>
+    <li><a href="index.html">Logout</a></li>
+  </ul>
+</div>
+
+<div class="main-content">
+  <div class="topbar">
+    <input type="text" placeholder="Search in course..." />
+    <div class="profile">
+      <span>Hello, Charan</span>
+      <img src="https://i.pravatar.cc/100?img=12">
+    </div>
+  </div>
+
+  <div class="dashboard">
+    <h1>Data Structures</h1>
+    <p>Course Overview & Learning Material</p>
+
+    <h2 class="section-title">Course Overview</h2>
+    <div class="info-card">
+      <h3>About the Course</h3>
+      <p>
+        Data Structures focus on organizing and storing data efficiently.
+        This course builds strong problem-solving skills using arrays,
+        linked lists, stacks, queues, trees, and graphs.
+      </p>
+    </div>
+
+    <h2 class="section-title">Topics Covered</h2>
+    <div class="info-card">
+      <ul>
+        <li>Arrays & Strings</li>
+        <li>Linked Lists</li>
+        <li>Stacks & Queues</li>
+        <li>Trees & Binary Search Trees</li>
+        <li>Graphs & Traversals</li>
+        <li>Hashing</li>
+        <li>Time & Space Complexity</li>
+      </ul>
+    </div>
+
+    <h2 class="section-title">Assignments</h2>
+
+    <div class="assignment-card">
+      <h3>Assignment 1: Linked List Implementation</h3>
+      <p>Deadline: Feb 20, 2025</p>
+      <p>Status: Pending</p>
+    </div>
+
+    <div class="assignment-card">
+      <h3>Assignment 2: Stack & Queue Applications</h3>
+      <p>Deadline: Feb 27, 2025</p>
+      <p>Status: Pending</p>
+    </div>
+
+    <div class="assignment-card">
+      <h3>Assignment 3: Binary Tree Traversals</h3>
+      <p>Deadline: Mar 5, 2025</p>
+      <p>Status: Pending</p>
+    </div>
+
+    <h2 class="section-title">Exams</h2>
+    <div class="info-card">
+      <ul>
+        <li>Midterm Exam — March 15, 2025</li>
+        <li>Final Practical — April 18, 2025</li>
+        <li>Final Exam — April 25, 2025</li>
+      </ul>
+    </div>
+
+  </div>
+</div>
+
+</body>
+</html>

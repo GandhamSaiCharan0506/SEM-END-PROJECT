@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KL LMS | DBMS</title>
+    <link rel="stylesheet" href="dashboard.css">
+    <style>
+        .section-title { margin-top: 25px; font-size: 26px; color: #8B0000; }
+        .info-card, .assignment-card {
+            background: #fff; padding: 25px; border-radius: 18px;
+            border-left: 6px solid #8B0000; box-shadow: 0 4px 18px rgba(0,0,0,0.1);
+            margin-bottom: 20px;
+        }
+        .assignment-card { cursor: pointer; }
+        ul { margin-left: 20px; }
+    </style>
+</head>
+
+<body>
+
+    <div class="sidebar">
+        <div>
+            <h2>KL LMS</h2>
+            <ul>
+                <li><a href="dashboard.html">Dashboard</a></li>
+                <li class="active"><a href="courses.html">Courses</a></li>
+                <li><a href="Assignments.html">Assignments</a></li>
+                <li><a href="Grades.html">Grades</a></li>
+                <li><a href="Announcements.html">Announcements</a></li>
+            </ul>
+        </div>
+        <ul><li><a href="index.html">Logout</a></li></ul>
+    </div>
+
+    <div class="main-content">
+
+        <div class="topbar">
+            <input type="text" placeholder="Search in course..." />
+            <div class="profile">
+                <span>Hello, Charan</span>
+                <img src="https://i.pravatar.cc/100?img=22" alt="Profile">
+            </div>
+        </div>
+
+        <div class="dashboard">
+            <h1>Database Management Systems</h1>
+            <p>Course Overview & Learning Material</p>
+
+            <h2 class="section-title">Course Overview</h2>
+            <div class="info-card">
+                <h3>About the Course</h3>
+                <p>
+                    DBMS teaches how data is stored, organized, retrieved, and managed efficiently.
+                    Students learn SQL, relational models, normalization, transactions, and indexing.
+                </p>
+            </div>
+
+            <h2 class="section-title">Topics Covered</h2>
+            <div class="info-card">
+                <h3>Module Breakdown</h3>
+                <ul>
+                    <li>Introduction to DBMS</li>
+                    <li>ER Models & Relational Models</li>
+                    <li>SQL Queries (DDL, DML, DCL)</li>
+                    <li>Normalization & Functional Dependencies</li>
+                    <li>Transactions & Concurrency Control</li>
+                    <li>Indexing & Query Optimization</li>
+                    <li>Mini Database Project</li>
+                </ul>
+            </div>
+
+            <h2 class="section-title">Assignments</h2>
+            <div class="assignment-card" onclick="alert('Opening Assignment 1...')">
+                <h3>Assignment 1: ER Diagram for E-Commerce DB</h3>
+                <p>Deadline: Feb 15, 2025</p>
+                <p>Status: Pending</p>
+            </div>
+
+            <div class="assignment-card" onclick="alert('Opening Assignment 2...')">
+                <h3>Assignment 2: SQL Queries Practice</h3>
+                <p>Deadline: Feb 25, 2025</p>
+                <p>Status: Not Submitted</p>
+            </div>
+
+            <div class="assignment-card" onclick="alert('Opening Assignment 3...')">
+                <h3>Assignment 3: Normalization Case Study</h3>
+                <p>Deadline: Mar 5, 2025</p>
+                <p>Status: Pending</p>
+            </div>
+
+            <h2 class="section-title">Exams</h2>
+            <div class="info-card">
+                <h3>Assessment Details</h3>
+                <ul>
+                    <li>Midterm Exam — March 20, 2025</li>
+                    <li>SQL Lab Exam — April 14, 2025</li>
+                    <li>Final Written Exam — April 28, 2025</li>
+                </ul>
+            </div>
+
+        </div>
+    </div>
+
+</body>
+</html>
